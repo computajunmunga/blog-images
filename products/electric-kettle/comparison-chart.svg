@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#fafafa"/>
+  <text x="400" y="40" font-family="system-ui, sans-serif" font-size="28" fill="#333" text-anchor="middle" font-weight="bold">전기포트 3종 비교 요약</text>
+  
+  <!-- Table Header -->
+  <rect x="50" y="80" width="700" height="50" fill="#2c3e50"/>
+  <text x="120" y="112" font-family="system-ui, sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">제품</text>
+  <text x="270" y="112" font-family="system-ui, sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">가격대</text>
+  <text x="420" y="112" font-family="system-ui, sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">주요 강점</text>
+  <text x="570" y="112" font-family="system-ui, sans-serif" font-size="16" fill="white" text-anchor="middle" font-weight="bold">추천 타입</text>
+  
+  <!-- Row 1: KitchenArt -->
+  <rect x="50" y="130" width="700" height="80" fill="white" stroke="#eee" stroke-width="1"/>
+  <text x="120" y="178" font-family="system-ui, sans-serif" font-size="15" fill="#2c3e50" text-anchor="middle" font-weight="bold">키친아트</text>
+  <text x="270" y="178" font-family="system-ui, sans-serif" font-size="15" fill="#e74c3c" text-anchor="middle" font-weight="bold">낮음 (2~3만원)</text>
+  <text x="420" y="178" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">가성비, 기본기 충실</text>
+  <text x="570" y="178" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">예산 중시 실용파</text>
+  
+  <!-- Row 2: Balmuda -->
+  <rect x="50" y="210" width="700" height="80" fill="#fdfdfd" stroke="#eee" stroke-width="1"/>
+  <text x="120" y="258" font-family="system-ui, sans-serif" font-size="15" fill="#2c3e50" text-anchor="middle" font-weight="bold">발뮤다</text>
+  <text x="270" y="258" font-family="system-ui, sans-serif" font-size="15" fill="#e74c3c" text-anchor="middle" font-weight="bold">높음 (10~15만원)</text>
+  <text x="420" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">디자인, 정밀 물줄기</text>
+  <text x="570" y="258" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">인테리어·드립커피 애호가</text>
+  
+  <!-- Row 3: Tefal -->
+  <rect x="50" y="290" width="700" height="80" fill="white" stroke="#eee" stroke-width="1"/>
+  <text x="120" y="338" font-family="system-ui, sans-serif" font-size="15" fill="#2c3e50" text-anchor="middle" font-weight="bold">테팔</text>
+  <text x="270" y="338" font-family="system-ui, sans-serif" font-size="15" fill="#e74c3c" text-anchor="middle" font-weight="bold">중간 (4~7만원)</text>
+  <text x="420" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">내구성, 안전기능, A/S</text>
+  <text x="570" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#555" text-anchor="middle">오래 쓰는 실속파</text>
+  
+  <!-- Footer note -->
+  <text x="400" y="430" font-family="system-ui, sans-serif" font-size="13" fill="#888" text-anchor="middle">※ 가격은 2026년 12월 기준 온라인 최저가 참고 | 개인 차이에 따라 체감 다를 수 있음</text>
+</svg>
